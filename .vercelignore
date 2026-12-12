@@ -1,0 +1,6 @@
+.DS_Store
+.claude
+screencapture-*.png
+ridhimaat*.jpeg
+/*.pdf
+.env*

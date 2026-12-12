@@ -9,3 +9,7 @@ screencapture-*.png
 ridhimaat*.jpeg
 *.pdf
 !site/assets/papers/*.pdf
+
+# Vercel
+.vercel
+.env*
