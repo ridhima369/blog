@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Local tooling
+.claude/
+
+# Source material: copies used by the site already live in site/assets
+screencapture-*.png
+ridhimaat*.jpeg
+*.pdf
+!site/assets/papers/*.pdf

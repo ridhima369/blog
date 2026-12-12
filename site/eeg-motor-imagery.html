@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding — Ridhima Kapoor</title>
+  <meta name="description" content="Can a brain–computer interface read imagined left- and right-hand movements from someone it has never seen before? We cleaned eye and muscle artifacts out of EEG recordings, aligned each new participant without labels, and tested on twelve held-out people.">
+  <link rel="preload" href="assets/fonts/poltawski.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header header--always-name">
+    <div class="header__bar container mini-cap">
+      <button class="burger mini-cap" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <a class="header__inline-name" href="index.html">Ridhima Kapoor</a>
+      <nav class="header__nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li><a href="work.html" aria-current="page">Projects &amp; papers</a></li>
+          <li><a href="op-eds.html">Op-eds</a></li>
+        </ul>
+      </nav>
+      <a class="header__contact" href="mailto:ridhima.v.kapoor@gmail.com">Contact</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+      <header class="article-head container grid">
+        <div class="article-head__meta">
+          <dl>
+            <div><dt class="mini-cap">Type</dt><dd>Preprint</dd></div>
+            <div><dt class="mini-cap">Authors</dt><dd>Samarth Gaggar, Ridhima Kapoor, Anirudh Nanniyur, Yuchen Wang</dd></div>
+            <div><dt class="mini-cap">Presented at</dt><dd>AI4BCI conference</dd></div>
+            <div><dt class="mini-cap">Year</dt><dd>2026</dd></div>
+          </dl>
+        </div>
+        <div class="article-head__main">
+          <h1 class="article-title">Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding</h1>
+          <p class="article-dek title-lede">Can a brain–computer interface read imagined left- and right-hand movements from someone it has never seen before? We cleaned eye and muscle artifacts out of EEG recordings, aligned each new participant without labels, and tested on twelve held-out people.</p>
+          <p class="article-byline mini-cap">By Ridhima Kapoor</p>
+          <p class="article-actions mini-cap"><a href="https://doi.org/10.31224/8924">Read on DOI</a><a href="assets/papers/kapoor-eeg-motor-imagery-preprint.pdf" download>Download PDF</a></p>
+        </div>
+      </header>
+
+      <div class="container"><hr class="hairline"></div>
+
+      <div class="article-body strate container grid">
+        <h2>Abstract</h2>
+        <p>Electroencephalographic (EEG) patterns associated with motor imagery vary across individuals, making decoding for new participants difficult. This study evaluates offline classification of left- and right-hand imagery using common spatial patterns (CSP) and a multilayer perceptron (MLP). Artifact handling precedes feature extraction, and covariance alignment for each test participant uses unlabeled trials. Screening retained 79 of 87 participants, with 55 assigned to training and 12 each to validation and testing. On 2,655 held-out trials, the CSP–MLP achieved 68.30% pooled balanced accuracy and an area under the receiver operating characteristic curve of 0.7616. Mean balanced accuracy across test participants was 68.13% for CSP–MLP and 67.75% for CSP with linear discriminant analysis. The training-majority predictor scored 50.00%.</p>
+        <h3 class="mini-cap">Keywords</h3>
+        <p>Motor imagery, brain–computer interfaces, EEG, artifact removal, common spatial patterns, participant-independent decoding.</p>
+        <h2>Results</h2>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <caption>Table 1 from the paper. All scores are computed across pooled trials; out-of-fold (OOF) training scores summarize model development. Dashes mark unreported metrics.</caption>
+            <thead><tr><th scope="col">Analysis</th><th scope="col">People</th><th scope="col">Trials</th><th scope="col">Pooled BA</th><th scope="col">Macro F1</th><th scope="col">AUC</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">MLP, train OOF</th><td>55</td><td>12,029</td><td>69.10%</td><td>69.10%</td><td>&ndash;</td></tr>
+              <tr><th scope="row">MLP, validation</th><td>12</td><td>2,535</td><td>66.42%</td><td>66.40%</td><td>73.09%</td></tr>
+              <tr><th scope="row">MLP, test</th><td>12</td><td>2,655</td><td>68.30%</td><td>68.19%</td><td>76.16%</td></tr>
+              <tr><th scope="row">CSP&ndash;LDA, test</th><td>12</td><td>2,655</td><td>67.80%</td><td>67.73%</td><td>&ndash;</td></tr>
+              <tr><th scope="row">Majority, test</th><td>12</td><td>2,655</td><td>50.00%</td><td>33.11%</td><td>&ndash;</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Across the 12 held-out participants, balanced accuracy ranged from 47.24% to 88.98%. The MLP scored higher than LDA for eight participants and lower for four, with a mean paired difference of 0.38 percentage points; the paired comparison gave little evidence of an advantage for the MLP (two-sided exact sign-flip test, p = 0.647).</p>
+        <h2>Conclusion</h2>
+        <p>The CSP–MLP achieved 68.30% pooled balanced accuracy on 2,655 trials from 12 held-out participants. Evaluating the MLP, CSP–LDA, and majority predictor on the same participant split provides reference scores for offline motor-imagery decoding with unlabeled participant alignment.</p>
+        <h2>Data availability</h2>
+        <p>The original EEG recordings are available in the Zenodo release of Dreyer et al. at <a href="https://doi.org/10.5281/zenodo.8089820">https://doi.org/10.5281/zenodo.8089820</a>. The analysis code and trained checkpoint are not publicly archived with this preprint.</p>
+        <h2>Cite this paper</h2>
+        <p>Gaggar, S., Kapoor, R., Nanniyur, A., &amp; Wang, Y. (2026). Artifact-Aware EEG Processing for Participant-Independent Motor-Imagery Decoding [Preprint]. <a href="https://doi.org/10.31224/8924">https://doi.org/10.31224/8924</a></p>
+      </div>
+    </article>
+
+    <nav class="article-next container" aria-label="More writing">
+      <a href="work.html"><span class="mini-cap">Back to</span><span class="article-next__title">Projects &amp; papers</span></a>
+      <a href="unequal-allocations.html"><span class="mini-cap">Next</span><span class="article-next__title">Unequal Allocations, Unequal Outcome: A Districtwide Analysis</span></a>
+    </nav>
+  </main>
+
+  <footer class="footer on-dark">
+    <div class="container">
+      <div class="footer__main mini-cap">
+        <p class="footer__name nameplate">Ridhima Kapoor</p>
+                <a href="mailto:ridhima.v.kapoor@gmail.com">ridhima.v.kapoor@gmail.com</a>
+        <div class="footer__links">
+          <a href="https://www.linkedin.com/in/ridhima-kapoor-467740292/" rel="me">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer__bottom mini-cap">
+        <p>&copy; Ridhima Kapoor 2026</p>
+        <nav aria-label="Footer">
+          <ul>
+            <li><a href="index.html">About</a></li>
+            <li><a href="work.html">Projects &amp; papers</a></li>
+            <li><a href="op-eds.html">Op-eds</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
